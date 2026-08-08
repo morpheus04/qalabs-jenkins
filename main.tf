@@ -12,5 +12,5 @@ terraform {
 }
 
 resource "aws_s3_bucket" "example" {
-  bucket = "jenkins-test-bucket-{demy}"
+  bucket = "jenkins-test-bucket-demy"
 }
